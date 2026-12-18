@@ -2,9 +2,9 @@
 
 [🔙 Back to Home](Home)
 
-_Sounds from hostile mobs: zombies, creepers, skeletons, wardens, sulfur cubes, etc._
+_Sounds from hostile mobs: zombies, creepers, skeletons, wardens, sulfur cubes, frostbites, etc._
 
-**Total:** 277 sounds · **Groups:** 38
+**Total:** 287 sounds · **Groups:** 40
 
 ---
 
@@ -77,12 +77,13 @@ _Sounds from hostile mobs: zombies, creepers, skeletons, wardens, sulfur cubes, 
 ### Drowned
 
 <details>
-<summary><b>Drowned</b> — 9 sounds · Basic mode ID: <code>minecraft:entity.drowned</code></summary>
+<summary><b>Drowned</b> — 10 sounds · Basic mode ID: <code>minecraft:entity.drowned</code></summary>
 
 | Sound ID | Action | Full ID |
 |----------|--------|---------|
 | `entity.drowned.ambient` | ambient | `minecraft:entity.drowned.ambient` |
 | `entity.drowned.ambient_water` | ambient_water | `minecraft:entity.drowned.ambient_water` |
+| `entity.drowned.converted_to_zombie` | converted_to_zombie | `minecraft:entity.drowned.converted_to_zombie` |
 | `entity.drowned.death` | death | `minecraft:entity.drowned.death` |
 | `entity.drowned.death_water` | death_water | `minecraft:entity.drowned.death_water` |
 | `entity.drowned.hurt` | hurt | `minecraft:entity.drowned.hurt` |
@@ -175,6 +176,22 @@ _Sounds from hostile mobs: zombies, creepers, skeletons, wardens, sulfur cubes, 
 
 </details>
 
+### Frostbite
+
+<details>
+<summary><b>Frostbite</b> — 6 sounds · Basic mode ID: <code>minecraft:entity.frostbite</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.frostbite.ambient` | ambient | `minecraft:entity.frostbite.ambient` |
+| `entity.frostbite.converted_to_zombie` | converted_to_zombie | `minecraft:entity.frostbite.converted_to_zombie` |
+| `entity.frostbite.death` | death | `minecraft:entity.frostbite.death` |
+| `entity.frostbite.hurt` | hurt | `minecraft:entity.frostbite.hurt` |
+| `entity.frostbite.step` | step | `minecraft:entity.frostbite.step` |
+| `entity.frostbite.throw` | throw | `minecraft:entity.frostbite.throw` |
+
+</details>
+
 ### Ghast
 
 <details>
@@ -239,6 +256,18 @@ _Sounds from hostile mobs: zombies, creepers, skeletons, wardens, sulfur cubes, 
 | `entity.husk.death` | death | `minecraft:entity.husk.death` |
 | `entity.husk.hurt` | hurt | `minecraft:entity.husk.hurt` |
 | `entity.husk.step` | step | `minecraft:entity.husk.step` |
+
+</details>
+
+### Ice Ball
+
+<details>
+<summary><b>Ice Ball</b> — 2 sounds · Basic mode ID: <code>minecraft:entity.ice_ball</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.ice_ball.break` | break | `minecraft:entity.ice_ball.break` |
+| `entity.ice_ball.throw` | throw | `minecraft:entity.ice_ball.throw` |
 
 </details>
 
@@ -634,7 +663,7 @@ _Sounds from hostile mobs: zombies, creepers, skeletons, wardens, sulfur cubes, 
 ### Zombie
 
 <details>
-<summary><b>Zombie</b> — 10 sounds · Basic mode ID: <code>minecraft:entity.zombie</code></summary>
+<summary><b>Zombie</b> — 11 sounds · Basic mode ID: <code>minecraft:entity.zombie</code></summary>
 
 | Sound ID | Action | Full ID |
 |----------|--------|---------|
@@ -643,6 +672,7 @@ _Sounds from hostile mobs: zombies, creepers, skeletons, wardens, sulfur cubes, 
 | `entity.zombie.attack_wooden_door` | attack_wooden_door | `minecraft:entity.zombie.attack_wooden_door` |
 | `entity.zombie.break_wooden_door` | break_wooden_door | `minecraft:entity.zombie.break_wooden_door` |
 | `entity.zombie.converted_to_drowned` | converted_to_drowned | `minecraft:entity.zombie.converted_to_drowned` |
+| `entity.zombie.converted_to_frostbite` | converted_to_frostbite | `minecraft:entity.zombie.converted_to_frostbite` |
 | `entity.zombie.death` | death | `minecraft:entity.zombie.death` |
 | `entity.zombie.destroy_egg` | destroy_egg | `minecraft:entity.zombie.destroy_egg` |
 | `entity.zombie.hurt` | hurt | `minecraft:entity.zombie.hurt` |

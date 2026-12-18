@@ -4,7 +4,7 @@
 
 _Background music, disc tracks, and user interface sounds._
 
-**Total:** 64 sounds · **Groups:** 37
+**Total:** 65 sounds · **Groups:** 38
 
 ---
 
@@ -181,6 +181,17 @@ _Background music, disc tracks, and user interface sounds._
 | Sound ID | Action | Full ID |
 |----------|--------|---------|
 | `music_disc.far` | far | `minecraft:music_disc.far` |
+
+</details>
+
+### Flurry
+
+<details>
+<summary><b>Flurry</b> — 1 sound · Basic mode ID: <code>minecraft:music_disc.flurry</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `music_disc.flurry` | flurry | `minecraft:music_disc.flurry` |
 
 </details>
 

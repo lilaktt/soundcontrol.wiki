@@ -4,7 +4,7 @@
 
 _All block-related sounds: breaking, placing, stepping, falling, etc._
 
-**Total:** 850 sounds · **Groups:** 201
+**Total:** 894 sounds · **Groups:** 209
 
 ---
 
@@ -317,6 +317,21 @@ _All block-related sounds: breaking, placing, stepping, falling, etc._
 
 </details>
 
+### Blue Ice
+
+<details>
+<summary><b>Blue Ice</b> — 5 sounds · Basic mode ID: <code>minecraft:block.blue_ice</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `block.blue_ice.break` | break | `minecraft:block.blue_ice.break` |
+| `block.blue_ice.fall` | fall | `minecraft:block.blue_ice.fall` |
+| `block.blue_ice.hit` | hit | `minecraft:block.blue_ice.hit` |
+| `block.blue_ice.place` | place | `minecraft:block.blue_ice.place` |
+| `block.blue_ice.step` | step | `minecraft:block.blue_ice.step` |
+
+</details>
+
 ### Bone Block
 
 <details>
@@ -340,6 +355,22 @@ _All block-related sounds: breaking, placing, stepping, falling, etc._
 | Sound ID | Action | Full ID |
 |----------|--------|---------|
 | `block.brewing_stand.brew` | brew | `minecraft:block.brewing_stand.brew` |
+
+</details>
+
+### Brittle Ice
+
+<details>
+<summary><b>Brittle Ice</b> — 6 sounds · Basic mode ID: <code>minecraft:block.brittle_ice</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `block.brittle_ice.break` | break | `minecraft:block.brittle_ice.break` |
+| `block.brittle_ice.crack` | crack | `minecraft:block.brittle_ice.crack` |
+| `block.brittle_ice.fall` | fall | `minecraft:block.brittle_ice.fall` |
+| `block.brittle_ice.hit` | hit | `minecraft:block.brittle_ice.hit` |
+| `block.brittle_ice.place` | place | `minecraft:block.brittle_ice.place` |
+| `block.brittle_ice.step` | step | `minecraft:block.brittle_ice.step` |
 
 </details>
 
@@ -604,6 +635,21 @@ _All block-related sounds: breaking, placing, stepping, falling, etc._
 | `block.chiseled_bookshelf.pickup.enchanted` | pickup.enchanted | `minecraft:block.chiseled_bookshelf.pickup.enchanted` |
 | `block.chiseled_bookshelf.place` | place | `minecraft:block.chiseled_bookshelf.place` |
 | `block.chiseled_bookshelf.step` | step | `minecraft:block.chiseled_bookshelf.step` |
+
+</details>
+
+### Chiseled Soulshale
+
+<details>
+<summary><b>Chiseled Soulshale</b> — 5 sounds · Basic mode ID: <code>minecraft:block.chiseled_soulshale</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `block.chiseled_soulshale.break` | break | `minecraft:block.chiseled_soulshale.break` |
+| `block.chiseled_soulshale.fall` | fall | `minecraft:block.chiseled_soulshale.fall` |
+| `block.chiseled_soulshale.hit` | hit | `minecraft:block.chiseled_soulshale.hit` |
+| `block.chiseled_soulshale.place` | place | `minecraft:block.chiseled_soulshale.place` |
+| `block.chiseled_soulshale.step` | step | `minecraft:block.chiseled_soulshale.step` |
 
 </details>
 
@@ -1150,6 +1196,21 @@ _All block-related sounds: breaking, placing, stepping, falling, etc._
 
 </details>
 
+### Frosted Ice
+
+<details>
+<summary><b>Frosted Ice</b> — 5 sounds · Basic mode ID: <code>minecraft:block.frosted_ice</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `block.frosted_ice.break` | break | `minecraft:block.frosted_ice.break` |
+| `block.frosted_ice.fall` | fall | `minecraft:block.frosted_ice.fall` |
+| `block.frosted_ice.hit` | hit | `minecraft:block.frosted_ice.hit` |
+| `block.frosted_ice.place` | place | `minecraft:block.frosted_ice.place` |
+| `block.frosted_ice.step` | step | `minecraft:block.frosted_ice.step` |
+
+</details>
+
 ### Fungus
 
 <details>
@@ -1317,6 +1378,54 @@ _All block-related sounds: breaking, placing, stepping, falling, etc._
 | `block.honey_block.place` | place | `minecraft:block.honey_block.place` |
 | `block.honey_block.slide` | slide | `minecraft:block.honey_block.slide` |
 | `block.honey_block.step` | step | `minecraft:block.honey_block.step` |
+
+</details>
+
+### Ice
+
+<details>
+<summary><b>Ice</b> — 6 sounds · Basic mode ID: <code>minecraft:block.ice</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `block.ice.ambient` | ambient | `minecraft:block.ice.ambient` |
+| `block.ice.break` | break | `minecraft:block.ice.break` |
+| `block.ice.fall` | fall | `minecraft:block.ice.fall` |
+| `block.ice.hit` | hit | `minecraft:block.ice.hit` |
+| `block.ice.place` | place | `minecraft:block.ice.place` |
+| `block.ice.step` | step | `minecraft:block.ice.step` |
+
+</details>
+
+### Ice Crystal
+
+<details>
+<summary><b>Ice Crystal</b> — 6 sounds · Basic mode ID: <code>minecraft:block.ice_crystal</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `block.ice_crystal.ambient` | ambient | `minecraft:block.ice_crystal.ambient` |
+| `block.ice_crystal.break` | break | `minecraft:block.ice_crystal.break` |
+| `block.ice_crystal.fall` | fall | `minecraft:block.ice_crystal.fall` |
+| `block.ice_crystal.hit` | hit | `minecraft:block.ice_crystal.hit` |
+| `block.ice_crystal.place` | place | `minecraft:block.ice_crystal.place` |
+| `block.ice_crystal.step` | step | `minecraft:block.ice_crystal.step` |
+
+</details>
+
+### Icicle
+
+<details>
+<summary><b>Icicle</b> — 6 sounds · Basic mode ID: <code>minecraft:block.icicle</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `block.icicle.break` | break | `minecraft:block.icicle.break` |
+| `block.icicle.fall` | fall | `minecraft:block.icicle.fall` |
+| `block.icicle.hit` | hit | `minecraft:block.icicle.hit` |
+| `block.icicle.land` | land | `minecraft:block.icicle.land` |
+| `block.icicle.place` | place | `minecraft:block.icicle.place` |
+| `block.icicle.step` | step | `minecraft:block.icicle.step` |
 
 </details>
 
@@ -1834,6 +1943,21 @@ _All block-related sounds: breaking, placing, stepping, falling, etc._
 | `block.nylium.hit` | hit | `minecraft:block.nylium.hit` |
 | `block.nylium.place` | place | `minecraft:block.nylium.place` |
 | `block.nylium.step` | step | `minecraft:block.nylium.step` |
+
+</details>
+
+### Packed Ice
+
+<details>
+<summary><b>Packed Ice</b> — 5 sounds · Basic mode ID: <code>minecraft:block.packed_ice</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `block.packed_ice.break` | break | `minecraft:block.packed_ice.break` |
+| `block.packed_ice.fall` | fall | `minecraft:block.packed_ice.fall` |
+| `block.packed_ice.hit` | hit | `minecraft:block.packed_ice.hit` |
+| `block.packed_ice.place` | place | `minecraft:block.packed_ice.place` |
+| `block.packed_ice.step` | step | `minecraft:block.packed_ice.step` |
 
 </details>
 

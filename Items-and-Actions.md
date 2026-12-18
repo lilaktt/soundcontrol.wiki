@@ -4,7 +4,7 @@
 
 _Item usage sounds, enchanting, player actions, equipment._
 
-**Total:** 114 sounds · **Groups:** 43
+**Total:** 123 sounds · **Groups:** 44
 
 ---
 
@@ -229,6 +229,24 @@ _Item usage sounds, enchanting, player actions, equipment._
 
 </details>
 
+### Goat Horn
+
+<details>
+<summary><b>Goat Horn</b> — 8 sounds · Basic mode ID: <code>minecraft:item.goat_horn</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `item.goat_horn.sound.0` | sound.0 | `minecraft:item.goat_horn.sound.0` |
+| `item.goat_horn.sound.1` | sound.1 | `minecraft:item.goat_horn.sound.1` |
+| `item.goat_horn.sound.2` | sound.2 | `minecraft:item.goat_horn.sound.2` |
+| `item.goat_horn.sound.3` | sound.3 | `minecraft:item.goat_horn.sound.3` |
+| `item.goat_horn.sound.4` | sound.4 | `minecraft:item.goat_horn.sound.4` |
+| `item.goat_horn.sound.5` | sound.5 | `minecraft:item.goat_horn.sound.5` |
+| `item.goat_horn.sound.6` | sound.6 | `minecraft:item.goat_horn.sound.6` |
+| `item.goat_horn.sound.7` | sound.7 | `minecraft:item.goat_horn.sound.7` |
+
+</details>
+
 ### Golden Dandelion
 
 <details>
@@ -347,11 +365,12 @@ _Item usage sounds, enchanting, player actions, equipment._
 ### Mob Effect
 
 <details>
-<summary><b>Mob Effect</b> — 3 sounds · Basic mode ID: <code>minecraft:event.mob_effect</code></summary>
+<summary><b>Mob Effect</b> — 4 sounds · Basic mode ID: <code>minecraft:event.mob_effect</code></summary>
 
 | Sound ID | Action | Full ID |
 |----------|--------|---------|
 | `event.mob_effect.bad_omen` | bad_omen | `minecraft:event.mob_effect.bad_omen` |
+| `event.mob_effect.freezing` | freezing | `minecraft:event.mob_effect.freezing` |
 | `event.mob_effect.raid_omen` | raid_omen | `minecraft:event.mob_effect.raid_omen` |
 | `event.mob_effect.trial_omen` | trial_omen | `minecraft:event.mob_effect.trial_omen` |
 

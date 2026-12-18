@@ -4,7 +4,7 @@
 
 _Sounds from passive and neutral mobs: cows, villagers, wolves, etc._
 
-**Total:** 565 sounds · **Groups:** 88
+**Total:** 654 sounds · **Groups:** 100
 
 ---
 
@@ -278,15 +278,70 @@ _Sounds from passive and neutral mobs: cows, villagers, wolves, etc._
 
 </details>
 
-### Chicken
+### Cat
 
 <details>
-<summary><b>Chicken</b> — 2 sounds · Basic mode ID: <code>minecraft:entity.chicken</code></summary>
+<summary><b>Cat</b> — 9 sounds · Basic mode ID: <code>minecraft:entity.cat</code></summary>
 
 | Sound ID | Action | Full ID |
 |----------|--------|---------|
+| `entity.cat.ambient` | ambient | `minecraft:entity.cat.ambient` |
+| `entity.cat.beg_for_food` | beg_for_food | `minecraft:entity.cat.beg_for_food` |
+| `entity.cat.death` | death | `minecraft:entity.cat.death` |
+| `entity.cat.eat` | eat | `minecraft:entity.cat.eat` |
+| `entity.cat.hiss` | hiss | `minecraft:entity.cat.hiss` |
+| `entity.cat.hurt` | hurt | `minecraft:entity.cat.hurt` |
+| `entity.cat.purr` | purr | `minecraft:entity.cat.purr` |
+| `entity.cat.purreow` | purreow | `minecraft:entity.cat.purreow` |
+| `entity.cat.stray_ambient` | stray_ambient | `minecraft:entity.cat.stray_ambient` |
+
+</details>
+
+### Cat Royal
+
+<details>
+<summary><b>Cat Royal</b> — 9 sounds · Basic mode ID: <code>minecraft:entity.cat_royal</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.cat_royal.ambient` | ambient | `minecraft:entity.cat_royal.ambient` |
+| `entity.cat_royal.beg_for_food` | beg_for_food | `minecraft:entity.cat_royal.beg_for_food` |
+| `entity.cat_royal.death` | death | `minecraft:entity.cat_royal.death` |
+| `entity.cat_royal.eat` | eat | `minecraft:entity.cat_royal.eat` |
+| `entity.cat_royal.hiss` | hiss | `minecraft:entity.cat_royal.hiss` |
+| `entity.cat_royal.hurt` | hurt | `minecraft:entity.cat_royal.hurt` |
+| `entity.cat_royal.purr` | purr | `minecraft:entity.cat_royal.purr` |
+| `entity.cat_royal.purreow` | purreow | `minecraft:entity.cat_royal.purreow` |
+| `entity.cat_royal.stray_ambient` | stray_ambient | `minecraft:entity.cat_royal.stray_ambient` |
+
+</details>
+
+### Chicken
+
+<details>
+<summary><b>Chicken</b> — 5 sounds · Basic mode ID: <code>minecraft:entity.chicken</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.chicken.ambient` | ambient | `minecraft:entity.chicken.ambient` |
+| `entity.chicken.death` | death | `minecraft:entity.chicken.death` |
 | `entity.chicken.egg` | egg | `minecraft:entity.chicken.egg` |
+| `entity.chicken.hurt` | hurt | `minecraft:entity.chicken.hurt` |
 | `entity.chicken.step` | step | `minecraft:entity.chicken.step` |
+
+</details>
+
+### Chicken Picky
+
+<details>
+<summary><b>Chicken Picky</b> — 4 sounds · Basic mode ID: <code>minecraft:entity.chicken_picky</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.chicken_picky.ambient` | ambient | `minecraft:entity.chicken_picky.ambient` |
+| `entity.chicken_picky.death` | death | `minecraft:entity.chicken_picky.death` |
+| `entity.chicken_picky.hurt` | hurt | `minecraft:entity.chicken_picky.hurt` |
+| `entity.chicken_picky.step` | step | `minecraft:entity.chicken_picky.step` |
 
 </details>
 
@@ -366,11 +421,29 @@ _Sounds from passive and neutral mobs: cows, villagers, wolves, etc._
 ### Cow
 
 <details>
-<summary><b>Cow</b> — 1 sound · Basic mode ID: <code>minecraft:entity.cow</code></summary>
+<summary><b>Cow</b> — 5 sounds · Basic mode ID: <code>minecraft:entity.cow</code></summary>
 
 | Sound ID | Action | Full ID |
 |----------|--------|---------|
+| `entity.cow.ambient` | ambient | `minecraft:entity.cow.ambient` |
+| `entity.cow.death` | death | `minecraft:entity.cow.death` |
+| `entity.cow.hurt` | hurt | `minecraft:entity.cow.hurt` |
 | `entity.cow.milk` | milk | `minecraft:entity.cow.milk` |
+| `entity.cow.step` | step | `minecraft:entity.cow.step` |
+
+</details>
+
+### Cow Moody
+
+<details>
+<summary><b>Cow Moody</b> — 4 sounds · Basic mode ID: <code>minecraft:entity.cow_moody</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.cow_moody.ambient` | ambient | `minecraft:entity.cow_moody.ambient` |
+| `entity.cow_moody.death` | death | `minecraft:entity.cow_moody.death` |
+| `entity.cow_moody.hurt` | hurt | `minecraft:entity.cow_moody.hurt` |
+| `entity.cow_moody.step` | step | `minecraft:entity.cow_moody.step` |
 
 </details>
 
@@ -970,7 +1043,7 @@ _Sounds from passive and neutral mobs: cows, villagers, wolves, etc._
 ### Parrot
 
 <details>
-<summary><b>Parrot</b> — 46 sounds · Basic mode ID: <code>minecraft:entity.parrot</code></summary>
+<summary><b>Parrot</b> — 47 sounds · Basic mode ID: <code>minecraft:entity.parrot</code></summary>
 
 | Sound ID | Action | Full ID |
 |----------|--------|---------|
@@ -990,6 +1063,7 @@ _Sounds from passive and neutral mobs: cows, villagers, wolves, etc._
 | `entity.parrot.imitate.ender_dragon` | imitate.ender_dragon | `minecraft:entity.parrot.imitate.ender_dragon` |
 | `entity.parrot.imitate.endermite` | imitate.endermite | `minecraft:entity.parrot.imitate.endermite` |
 | `entity.parrot.imitate.evoker` | imitate.evoker | `minecraft:entity.parrot.imitate.evoker` |
+| `entity.parrot.imitate.frostbite` | imitate.frostbite | `minecraft:entity.parrot.imitate.frostbite` |
 | `entity.parrot.imitate.ghast` | imitate.ghast | `minecraft:entity.parrot.imitate.ghast` |
 | `entity.parrot.imitate.guardian` | imitate.guardian | `minecraft:entity.parrot.imitate.guardian` |
 | `entity.parrot.imitate.hoglin` | imitate.hoglin | `minecraft:entity.parrot.imitate.hoglin` |
@@ -1026,12 +1100,44 @@ _Sounds from passive and neutral mobs: cows, villagers, wolves, etc._
 ### Pig
 
 <details>
-<summary><b>Pig</b> — 2 sounds · Basic mode ID: <code>minecraft:entity.pig</code></summary>
+<summary><b>Pig</b> — 6 sounds · Basic mode ID: <code>minecraft:entity.pig</code></summary>
 
 | Sound ID | Action | Full ID |
 |----------|--------|---------|
+| `entity.pig.ambient` | ambient | `minecraft:entity.pig.ambient` |
+| `entity.pig.death` | death | `minecraft:entity.pig.death` |
+| `entity.pig.eat` | eat | `minecraft:entity.pig.eat` |
+| `entity.pig.hurt` | hurt | `minecraft:entity.pig.hurt` |
 | `entity.pig.saddle` | saddle | `minecraft:entity.pig.saddle` |
 | `entity.pig.step` | step | `minecraft:entity.pig.step` |
+
+</details>
+
+### Pig Big
+
+<details>
+<summary><b>Pig Big</b> — 4 sounds · Basic mode ID: <code>minecraft:entity.pig_big</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.pig_big.ambient` | ambient | `minecraft:entity.pig_big.ambient` |
+| `entity.pig_big.death` | death | `minecraft:entity.pig_big.death` |
+| `entity.pig_big.eat` | eat | `minecraft:entity.pig_big.eat` |
+| `entity.pig_big.hurt` | hurt | `minecraft:entity.pig_big.hurt` |
+
+</details>
+
+### Pig Mini
+
+<details>
+<summary><b>Pig Mini</b> — 4 sounds · Basic mode ID: <code>minecraft:entity.pig_mini</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.pig_mini.ambient` | ambient | `minecraft:entity.pig_mini.ambient` |
+| `entity.pig_mini.death` | death | `minecraft:entity.pig_mini.death` |
+| `entity.pig_mini.eat` | eat | `minecraft:entity.pig_mini.eat` |
+| `entity.pig_mini.hurt` | hurt | `minecraft:entity.pig_mini.hurt` |
 
 </details>
 
@@ -1391,12 +1497,114 @@ _Sounds from passive and neutral mobs: cows, villagers, wolves, etc._
 ### Wolf
 
 <details>
-<summary><b>Wolf</b> — 2 sounds · Basic mode ID: <code>minecraft:entity.wolf</code></summary>
+<summary><b>Wolf</b> — 8 sounds · Basic mode ID: <code>minecraft:entity.wolf</code></summary>
 
 | Sound ID | Action | Full ID |
 |----------|--------|---------|
+| `entity.wolf.ambient` | ambient | `minecraft:entity.wolf.ambient` |
+| `entity.wolf.death` | death | `minecraft:entity.wolf.death` |
+| `entity.wolf.growl` | growl | `minecraft:entity.wolf.growl` |
+| `entity.wolf.hurt` | hurt | `minecraft:entity.wolf.hurt` |
+| `entity.wolf.pant` | pant | `minecraft:entity.wolf.pant` |
 | `entity.wolf.shake` | shake | `minecraft:entity.wolf.shake` |
 | `entity.wolf.step` | step | `minecraft:entity.wolf.step` |
+| `entity.wolf.whine` | whine | `minecraft:entity.wolf.whine` |
+
+</details>
+
+### Wolf Angry
+
+<details>
+<summary><b>Wolf Angry</b> — 6 sounds · Basic mode ID: <code>minecraft:entity.wolf_angry</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.wolf_angry.ambient` | ambient | `minecraft:entity.wolf_angry.ambient` |
+| `entity.wolf_angry.death` | death | `minecraft:entity.wolf_angry.death` |
+| `entity.wolf_angry.growl` | growl | `minecraft:entity.wolf_angry.growl` |
+| `entity.wolf_angry.hurt` | hurt | `minecraft:entity.wolf_angry.hurt` |
+| `entity.wolf_angry.pant` | pant | `minecraft:entity.wolf_angry.pant` |
+| `entity.wolf_angry.whine` | whine | `minecraft:entity.wolf_angry.whine` |
+
+</details>
+
+### Wolf Big
+
+<details>
+<summary><b>Wolf Big</b> — 6 sounds · Basic mode ID: <code>minecraft:entity.wolf_big</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.wolf_big.ambient` | ambient | `minecraft:entity.wolf_big.ambient` |
+| `entity.wolf_big.death` | death | `minecraft:entity.wolf_big.death` |
+| `entity.wolf_big.growl` | growl | `minecraft:entity.wolf_big.growl` |
+| `entity.wolf_big.hurt` | hurt | `minecraft:entity.wolf_big.hurt` |
+| `entity.wolf_big.pant` | pant | `minecraft:entity.wolf_big.pant` |
+| `entity.wolf_big.whine` | whine | `minecraft:entity.wolf_big.whine` |
+
+</details>
+
+### Wolf Cute
+
+<details>
+<summary><b>Wolf Cute</b> — 6 sounds · Basic mode ID: <code>minecraft:entity.wolf_cute</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.wolf_cute.ambient` | ambient | `minecraft:entity.wolf_cute.ambient` |
+| `entity.wolf_cute.death` | death | `minecraft:entity.wolf_cute.death` |
+| `entity.wolf_cute.growl` | growl | `minecraft:entity.wolf_cute.growl` |
+| `entity.wolf_cute.hurt` | hurt | `minecraft:entity.wolf_cute.hurt` |
+| `entity.wolf_cute.pant` | pant | `minecraft:entity.wolf_cute.pant` |
+| `entity.wolf_cute.whine` | whine | `minecraft:entity.wolf_cute.whine` |
+
+</details>
+
+### Wolf Grumpy
+
+<details>
+<summary><b>Wolf Grumpy</b> — 6 sounds · Basic mode ID: <code>minecraft:entity.wolf_grumpy</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.wolf_grumpy.ambient` | ambient | `minecraft:entity.wolf_grumpy.ambient` |
+| `entity.wolf_grumpy.death` | death | `minecraft:entity.wolf_grumpy.death` |
+| `entity.wolf_grumpy.growl` | growl | `minecraft:entity.wolf_grumpy.growl` |
+| `entity.wolf_grumpy.hurt` | hurt | `minecraft:entity.wolf_grumpy.hurt` |
+| `entity.wolf_grumpy.pant` | pant | `minecraft:entity.wolf_grumpy.pant` |
+| `entity.wolf_grumpy.whine` | whine | `minecraft:entity.wolf_grumpy.whine` |
+
+</details>
+
+### Wolf Puglin
+
+<details>
+<summary><b>Wolf Puglin</b> — 6 sounds · Basic mode ID: <code>minecraft:entity.wolf_puglin</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.wolf_puglin.ambient` | ambient | `minecraft:entity.wolf_puglin.ambient` |
+| `entity.wolf_puglin.death` | death | `minecraft:entity.wolf_puglin.death` |
+| `entity.wolf_puglin.growl` | growl | `minecraft:entity.wolf_puglin.growl` |
+| `entity.wolf_puglin.hurt` | hurt | `minecraft:entity.wolf_puglin.hurt` |
+| `entity.wolf_puglin.pant` | pant | `minecraft:entity.wolf_puglin.pant` |
+| `entity.wolf_puglin.whine` | whine | `minecraft:entity.wolf_puglin.whine` |
+
+</details>
+
+### Wolf Sad
+
+<details>
+<summary><b>Wolf Sad</b> — 6 sounds · Basic mode ID: <code>minecraft:entity.wolf_sad</code></summary>
+
+| Sound ID | Action | Full ID |
+|----------|--------|---------|
+| `entity.wolf_sad.ambient` | ambient | `minecraft:entity.wolf_sad.ambient` |
+| `entity.wolf_sad.death` | death | `minecraft:entity.wolf_sad.death` |
+| `entity.wolf_sad.growl` | growl | `minecraft:entity.wolf_sad.growl` |
+| `entity.wolf_sad.hurt` | hurt | `minecraft:entity.wolf_sad.hurt` |
+| `entity.wolf_sad.pant` | pant | `minecraft:entity.wolf_sad.pant` |
+| `entity.wolf_sad.whine` | whine | `minecraft:entity.wolf_sad.whine` |
 
 </details>
 
@@ -1418,7 +1626,7 @@ _Sounds from passive and neutral mobs: cows, villagers, wolves, etc._
 ### Zombie Nautilus
 
 <details>
-<summary><b>Zombie Nautilus</b> — 12 sounds · Basic mode ID: <code>minecraft:entity.zombie_nautilus</code></summary>
+<summary><b>Zombie Nautilus</b> — 13 sounds · Basic mode ID: <code>minecraft:entity.zombie_nautilus</code></summary>
 
 | Sound ID | Action | Full ID |
 |----------|--------|---------|
@@ -1433,6 +1641,7 @@ _Sounds from passive and neutral mobs: cows, villagers, wolves, etc._
 | `entity.zombie_nautilus.eat` | eat | `minecraft:entity.zombie_nautilus.eat` |
 | `entity.zombie_nautilus.hurt` | hurt | `minecraft:entity.zombie_nautilus.hurt` |
 | `entity.zombie_nautilus.hurt_land` | hurt_land | `minecraft:entity.zombie_nautilus.hurt_land` |
+| `entity.zombie_nautilus.riding` | riding | `minecraft:entity.zombie_nautilus.riding` |
 | `entity.zombie_nautilus.swim` | swim | `minecraft:entity.zombie_nautilus.swim` |
 
 </details>

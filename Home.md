@@ -1,6 +1,6 @@
 # 🔊 Sound Control — Sound Wiki
 
-Complete reference of all **1896** vanilla Minecraft sounds (up to 26.3-snapshot-3).
+Complete reference of all **2049** vanilla Minecraft sounds (up to 26.4.1).
 
 Use this wiki to find the exact Sound ID you need, then manage it in the mod!
 
@@ -10,12 +10,12 @@ Use this wiki to find the exact Sound ID you need, then manage it in the mod!
 
 | Category | Sounds | Description |
 |----------|--------|-------------|
-| [🧱 **Blocks**](Blocks) | 850 | All block-related sounds: breaking, placing, stepping, falling, etc. |
-| [💀 **Hostile Mobs**](Hostile-Mobs) | 277 | Sounds from hostile mobs: zombies, creepers, skeletons, wardens, etc. |
-| [🐄 **Passive Mobs**](Passive-Mobs) | 565 | Sounds from passive and neutral mobs: cows, villagers, wolves, etc. |
+| [🧱 **Blocks**](Blocks) | 894 | All block-related sounds: breaking, placing, stepping, falling, etc. |
+| [💀 **Hostile Mobs**](Hostile-Mobs) | 287 | Sounds from hostile mobs: zombies, creepers, skeletons, wardens, etc. |
+| [🐄 **Passive Mobs**](Passive-Mobs) | 654 | Sounds from passive and neutral mobs: cows, villagers, wolves, etc. |
 | [🌧️ **Ambient & Weather**](Ambient-and-Weather) | 25 | Environmental sounds: caves, biome ambience, rain, thunder. |
-| [🎵 **Music & UI**](Music-and-UI) | 64 | Background music, disc tracks, and user interface sounds. |
-| [⚔️ **Items & Actions**](Items-and-Actions) | 114 | Item usage sounds, enchanting, player actions, equipment. |
+| [🎵 **Music & UI**](Music-and-UI) | 65 | Background music, disc tracks, and user interface sounds. |
+| [⚔️ **Items & Actions**](Items-and-Actions) | 123 | Item usage sounds, enchanting, player actions, equipment. |
 | [📦 **Other**](Other) | 1 | Uncategorized sounds that don't fit other categories. |
 
 ---
